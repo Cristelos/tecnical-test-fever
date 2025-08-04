@@ -1,0 +1,17 @@
+// Botón primario (actual)
+.cta-button {
+  @include button($c-accent, $c-primary, $c-primary, $c-accent-alt, $c-white);
+}
+
+// Botón secundario (outline)
+.cta-button--secondary {
+  @include button($c-accent-alt, $c-primary, $c-primary, $c-accent, $c-white);
+
+}
+
+// Botón ghost (solo texto)
+.cta-button--ghost {
+  @include button(transparent, $c-primary, transparent, transparent, $c-accent);
+  box-shadow: none;
+  border: none;
+}

@@ -1,0 +1,187 @@
+#menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: $mh-section;
+  background-color: $c-accent;
+
+  .menu-container {
+    max-width: $mw-content;
+    text-align: center;
+    margin-block: 185px; 
+
+    h2 {
+      color: $c-white;
+      font-size: 4.6rem; 
+      text-shadow: 6px 7px 0 $c-black, -1px -1px 0 $c-black, 2px 0px 0 $c-black,
+        1px 1px 0 $c-black;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      margin-block: -$spacing-sm $spacing-xl;
+    }
+
+    .menu-elements {
+      width: 100%;
+      padding: $spacing-lg;
+      max-width: $mw-content;
+      margin: 0 auto;
+
+      .menu-items {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: $spacing-lg;
+
+        .menu-item {
+          background: $c-white;
+          border: $border-thin solid $c-primary;
+          border-radius: $radius-md;
+          box-shadow: $shadow-md;
+          padding: $spacing-xl;
+          transition: transform 0.2s ease, box-shadow 0.2s ease;
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          align-items: flex-start;
+          color: $c-black;
+          min-height: 500px;
+
+          &:hover {
+            transform: translateY(-5px);
+            box-shadow: 8px 10px 0 $c-primary;
+          }
+
+          .menu-img {
+            width: 100%;
+            height: 200px;
+            border: $border-medium solid $c-primary;
+            border-radius: $radius-md;
+            overflow: hidden;
+
+            picture {
+              display: block;
+              width: 100%;
+              height: 100%;
+            }
+
+            img {
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+              display: block;
+            }
+          }
+
+          .menu-name-price {
+            display: grid;
+            grid-template-columns: 1fr 80px;
+            gap: $spacing-lg;
+            margin-block: $spacing-xl $spacing-md;
+            width: 100%;
+            justify-items: stretch;
+
+            .menu-title {
+              font-family: $f-montserrat;
+              font-size: 1rem;
+              font-weight: $fw-bold;
+              text-transform: uppercase;
+              text-align: left;
+            }
+
+            .price-details {
+              display: flex;
+              flex-direction: column;
+              flex-wrap: wrap;
+              align-items: flex-end;
+              width: 80px;
+
+              .menu-price {
+                font-size: 1.3rem;
+                font-weight: $fw-regular;
+              }
+
+              .taxes {
+                font-size: 0.8rem;
+                color: $c-grey;
+              }
+            }
+          }
+
+          .menu-description {
+            font-family: $f-roboto;
+            font-size: 1rem;
+            line-height: 1.4;
+            flex: 1;
+            margin-bottom: $spacing-lg;
+            text-align: left;
+            color: $c-grey;
+            text-wrap: pretty;
+          }
+
+          .menu-actions {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+
+            .menu-quantity {
+              width: 60px;
+              padding: $spacing-sm;
+              border: $border-thin solid $c-primary;
+              border-radius: $radius-md;
+              font-size: 1rem;
+              text-align: center;
+              box-shadow: 3px 4px 0 $c-primary;
+
+              &:focus {
+                outline: 3px solid $c-primary;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: $mw-tablet) {
+    min-height: $mh-section-mobile;
+    padding: $spacing-lg $spacing-md;
+
+    .menu-item {
+      min-height: 400px;
+      padding: $spacing-lg;
+    }
+
+    .menu-img {
+      height: 150px;
+    }
+
+    .menu-actions {
+      display: flex !important;
+      flex-direction: column !important;
+      gap: $spacing-md;
+
+      .menu-quantity {
+        width: 100%;
+        padding: $spacing-md;
+        font-size: 1.2rem;
+        border-radius: 8px;
+      }
+
+      .cta-button--secondary {
+        width: 100%;
+        text-align: center;
+        font-size: 1.1rem;
+        padding: $spacing-md;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        flex-direction: row;
+        justify-content: center;
+      }
+    }
+  }
+}

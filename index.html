@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Los Pollos Hermanos</title>
+    <meta name="title" content="Los Pollos Hermanos" />
+    <meta
+      name="description"
+      content="Los Pollos Hermanos – The best fried chicken in Madrid. Order our famous chicken, wings, burgers and more."
+    />
+
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!--Navigation-->
+    <header>
+      <div class="header-container">
+        <nav class="navigation" aria-label="Menú principal">
+          <!-- Navigation menu responsive -->
+          <div id="mobile-menu">
+            <button id="menu-toggle" class="menu-icon" aria-label="Abrir menú">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+
+            <div class="mobile-menu-panel" role="dialog">
+              <div class="mobile-menu-header">
+                <img
+                  src="./src/assets/images/header/lph-logo.png"
+                  alt="Los Pollos Hermanos"
+                  class="menu-logo"
+                />
+              </div>
+              <ul class="navigation-items-mobile">
+                <li><a href="#info">Info</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#location">Location</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Navigation menu desktop -->
+          <div class="navigaton-desktop">
+            <ul class="navigation-items">
+              <li><a href="#info">Info</a></li>
+              <li><a href="#menu">Menu</a></li>
+              <li><a href="#location">Location</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- Logo -->
+        <div class="logo">
+          <a href="#info" aria-label="Ir al inicio" role="link">
+            <img
+              src="./src/assets/images/header/lph-logo.png"
+              alt="Los Pollos Hermanos"
+            />
+          </a>
+        </div>
+
+        <!-- Navigation cart -->
+        <nav class="navigation" aria-label="Carrito">
+          <ul class="navigation-items">
+            <!-- Shop navigation element -->
+            <li class="shopping-cart-navigation">
+              <i aria-hidden="true" class="material-icons">shopping_basket</i>
+              <p id="items-quantity">0</p>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <div id="mobile-menu-overlay"></div>
+
+    <!--Hero section-->
+    <section id="info" class="hero" role="banner" aria-labelledby="hero-title">
+      <!-- Hero content -->
+      <video
+        autoplay
+        muted
+        loop
+        playsinline
+        aria-hidden="true"
+        class="hero-video"
+        poster="./src/assets/images/footer/optimized/footer-bg.webp"
+      >
+        <source src="/src/assets/videos/hero-video.mp4" type="video/mp4" />
+        <!-- Fallback -->
+        <picture>
+          <source
+            srcset="./src/assets/images/footer/optimized/footer-bg.avif"
+            type="image/avif"
+          />
+          <source
+            srcset="./src/assets/images/footer/optimized/footer-bg.webp"
+            type="image/webp"
+          />
+          <img
+            src="./src/assets/images/footer/optimized/footer-bg.webp"
+            alt="Delicious fried chicken from Los Pollos Hermanos"
+            loading="eager"
+          />
+        </picture>
+      </video>
+
+      <div class="hero-content">
+        <h1
+          aria-label="Los Pollos Hermanos – Order our famous fried chicken now"
+        >
+          Order fried chicken now
+        </h1>
+
+        <p>Get famous chicken however you want it.</p>
+        <a href="#menu" class="cta-button" aria-label="Order chicken now"
+          >Order now</a
+        >
+      </div>
+    </section>
+
+    <main>
+      <!-- Menu section -->
+      <section id="menu">
+        <div class="menu-container">
+          <h2>Menu</h2>
+          <p class="subtitle">
+            Menu varies by location. Please contact your local restaurant to
+            verify menu availability.
+          </p>
+
+          <div class="menu-elements">
+            <div class="menu-items">
+              <!-- Chicken burger -->
+              <article class="menu-item">
+                <div class="menu-img">
+                  <picture>
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-chicken-buger.avif
+                      "
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-chicken-buger.webp
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="./src/assets/images/gastro/optimized/gasto-item-chicken-buger.webp"
+                      alt="Delicious chicken burger"
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+                <div class="menu-name-price">
+                  <h3 class="menu-title">Chicken Burger</h3>
+                  <div class="price-details">
+                    <p class="menu-price" data-price="10.00">$10.00</p>
+                    <p class="taxes">21% VAT</p>
+                  </div>
+                </div>
+                <p class="menu-description">
+                  We placed 70 years of delicious into this sandwich. Taste our
+                  legendary hand-battered chicken.
+                </p>
+                <div class="menu-actions">
+                  <input
+                    type="number"
+                    class="menu-quantity"
+                    min="1"
+                    max="20"
+                    step="1"
+                    value="1"
+                    aria-label="Select quantity"
+                  />
+                  <button
+                    class="cta-button--secondary"
+                    aria-label="Add to cart Chicken Burger"
+                  >
+                    <i aria-hidden="true" class="material-icons"
+                      >local_grocery_store</i
+                    >
+                    Add to cart
+                  </button>
+                </div>
+              </article>
+
+              <!-- Chicken wings -->
+              <article class="menu-item">
+                <div class="menu-img">
+                  <picture>
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-chicken-wings.avif
+                      "
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-chicken-wings.webp
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="./src/assets/images/gastro/optimized/gasto-item-chicken-wings.webp"
+                      alt="Delicious chicken wings"
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+                <div class="menu-name-price">
+                  <h3 class="menu-title">Chicken Wings</h3>
+                  <div class="price-details">
+                    <p class="menu-price" data-price="9.00">$9.00</p>
+                    <p class="taxes">21% VAT</p>
+                  </div>
+                </div>
+                <p class="menu-description">
+                  Get your fill with the Texas-Sized Meal: 3PC Legs & Thighs, 2
+                  regular sides plus a signature jalapeño pepper.
+                </p>
+                <div class="menu-actions">
+                  <input
+                    type="number"
+                    class="menu-quantity"
+                    min="1"
+                    max="20"
+                    step="1"
+                    value="1"
+                    aria-label="Select quantity"
+                  />
+                  <button
+                    class="cta-button--secondary"
+                    aria-label="Add to cart Chicken Wings"
+                  >
+                    <i aria-hidden="true" class="material-icons"
+                      >local_grocery_store</i
+                    >
+                    Add to cart
+                  </button>
+                </div>
+              </article>
+
+              <!-- Beer -->
+              <article class="menu-item">
+                <div class="menu-img">
+                  <picture>
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-beer.avif
+                      "
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-beer.webp
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="./src/assets/images/gastro/optimized/gasto-item-beer.webp"
+                      alt="Fresh cold beer"
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+                <div class="menu-name-price">
+                  <h3 class="menu-title">Beer</h3>
+                  <div class="price-details">
+                    <p class="menu-price" data-price="2.20">$2.20</p>
+                    <p class="taxes">21% VAT</p>
+                  </div>
+                </div>
+                <p class="menu-description">Just simple and fresh beer.</p>
+                <div class="menu-actions">
+                  <input
+                    type="number"
+                    class="menu-quantity"
+                    min="1"
+                    max="20"
+                    step="1"
+                    value="1"
+                    aria-label="Select quantity"
+                  />
+                  <button
+                    class="cta-button--secondary"
+                    aria-label="Add to cart Beer"
+                  >
+                    <i aria-hidden="true" class="material-icons"
+                      >local_grocery_store</i
+                    >
+                    Add to cart
+                  </button>
+                </div>
+              </article>
+
+              <!-- French fries -->
+              <article class="menu-item">
+                <div class="menu-img">
+                  <picture>
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-french-fries.avif
+                      "
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-french-fries.webp
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="./src/assets/images/gastro/optimized/gasto-item-french-fries.webp"
+                      alt="Golden crispy french fries"
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+                <div class="menu-name-price">
+                  <h3 class="menu-title">French Fries</h3>
+                  <div class="price-details">
+                    <p class="menu-price" data-price="12.00">$12.00</p>
+                    <p class="taxes">21% VAT</p>
+                  </div>
+                </div>
+                <p class="menu-description">
+                  Our fries are extra-long and center-cut from Grade A potatoes.
+                  They are cooked to a golden-brown crisp while remaining
+                  slightly soft in the middle.
+                </p>
+                <div class="menu-actions">
+                  <input
+                    type="number"
+                    class="menu-quantity"
+                    min="1"
+                    max="20"
+                    step="1"
+                    value="1"
+                    aria-label="Select quantity"
+                  />
+                  <button
+                    class="cta-button--secondary"
+                    aria-label="Add to cart French Fries"
+                  >
+                    <i aria-hidden="true" class="material-icons"
+                      >local_grocery_store</i
+                    >
+                    Add to cart
+                  </button>
+                </div>
+              </article>
+
+              <!-- Milkshake -->
+              <article class="menu-item">
+                <div class="menu-img">
+                  <picture>
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-milkshake.avif
+                      "
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-milkshake.webp
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="./src/assets/images/gastro/optimized/gasto-item-milkshake.webp"
+                      alt="Creamy milkshake"
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+                <div class="menu-name-price">
+                  <h3 class="menu-title">Milkshake</h3>
+                  <div class="price-details">
+                    <p class="menu-price" data-price="1.80">$1.80</p>
+                    <p class="taxes">21% VAT</p>
+                  </div>
+                </div>
+                <p class="menu-description">
+                  Our creamy Milkshakes are hand-spun the old-fashioned way each
+                  time and feature delicious. Topped with whipped cream and a
+                  cherry.
+                </p>
+                <div class="menu-actions">
+                  <input
+                    type="number"
+                    class="menu-quantity"
+                    min="1"
+                    max="20"
+                    step="1"
+                    value="1"
+                    aria-label="Select quantity"
+                  />
+                  <button
+                    class="cta-button--secondary"
+                    aria-label="Add to cart Milkshake"
+                  >
+                    <i aria-hidden="true" class="material-icons"
+                      >local_grocery_store</i
+                    >
+                    Add to cart
+                  </button>
+                </div>
+              </article>
+
+              <!-- Fried chicken -->
+              <article class="menu-item">
+                <div class="menu-img">
+                  <picture>
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-fried-chicken.avif
+                      "
+                      type="image/avif"
+                    />
+                    <source
+                      srcset="
+                        ./src/assets/images/gastro/optimized/gasto-item-fried-chicken.webp
+                      "
+                      type="image/webp"
+                    />
+                    <img
+                      src="./src/assets/images/gastro/optimized/gasto-item-fried-chicken.webp"
+                      alt="Tender fried chicken"
+                      loading="lazy"
+                    />
+                  </picture>
+                </div>
+                <div class="menu-name-price">
+                  <h3 class="menu-title">Fried Chicken</h3>
+                  <div class="price-details">
+                    <p class="menu-price" data-price="8.00">$8.00</p>
+                    <p class="taxes">21% VAT</p>
+                  </div>
+                </div>
+                <p class="menu-description">
+                  We use premium chicken breast tenderloins to make the most
+                  tender chicken fingers possible. Our special marinade adds
+                  flavor and locks in moisture.
+                </p>
+                <div class="menu-actions">
+                  <input
+                    type="number"
+                    class="menu-quantity"
+                    min="1"
+                    max="20"
+                    step="1"
+                    value="1"
+                    aria-label="Select quantity"
+                  />
+                  <button
+                    class="cta-button--secondary"
+                    aria-label="Add to cart Fried Chicken"
+                  >
+                    <i aria-hidden="true" class="material-icons"
+                      >local_grocery_store</i
+                    >
+                    Add to cart
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location section -->
+      <section id="location">
+        <div class="location-container">
+          <div id="map"></div>
+          <div class="location-info">
+            <h2>New Los Pollos Hermanos restaurant in Madrid!</h2>
+
+            <p>
+              The first establishment in Spain to incorporate the new company
+              image. The restaurants sporting the new image have been warmly
+              welcomed by the public, with growth above 30% in those premises
+              with the new Los Pollos Hermanos identity.
+            </p>
+            <p>
+              Pollos Hermanos, flagship brand of Eat Out restoration group,
+              announced the opening its first restaurant in Madrid, at
+              <strong> Puerta de Alcalá</strong>.
+            </p>
+            <div class="location-ctas">
+              <button
+                class="cta-button"
+                onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=40.4189232,-3.68912', '_blank')"
+              >
+                <i aria-hidden="true" class="material-icons">location_on</i> Get
+                directions
+              </button>
+              <a
+                href="https://www.google.com/maps/place/C.+de+Valenzuela,+4,+28014+Madrid/@40.4189232,-3.6896672,19z/data=!3m1!4b1!4m5!3m4!1s0xd42289b8d392581:0x32bfed1206105c2b!8m2!3d40.4189232!4d-3.68912"
+                class="cta-button--secondary"
+                target="_blank"
+                aria-label="Open Google Maps directions to C. de Valenzuela, 4 Madrid"
+                ><i aria-hidden="true" class="material-icons">open_in_new</i> C.
+                de Valenzuela, 4</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Partners section -->
+      <section id="partners" role="contentinfo">
+        <div class="partners-container">
+          <figure>
+            <figcaption>In partnership with:</figcaption>
+            <div class="logo-badge">
+              <img
+                src="./src/assets/images/general/fever-logo.svg"
+                alt="Fever logo"
+              />
+            </div>
+          </figure>
+
+          <figure>
+            <figcaption>Event by:</figcaption>
+            <div class="logo-badge">
+              <img
+                src="./src/assets/images/header/lph-logo.png"
+                alt="Los Pollos Hermanos"
+              />
+            </div>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <p>© 2022 LPH / Los Pollos Hermanos.</p>
+        <p>All Rights Reserved. Los Pollos Hermanos is an original license.</p>
+        <p>
+          <a href="#" aria-label="Open privacy and policy">Privacy policy</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Cart panel -->
+    <div
+      id="cart-panel"
+      class="cart-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-title"
+    >
+      <div class="cart-header">
+        <h3 id="cart-title">Your Order</h3>
+        <button id="close-cart" aria-label="Close cart" class="close-button">
+          &times;
+        </button>
+      </div>
+
+      <div id="cart-items" class="cart-items" role="list">
+        <p class="empty-cart">Your cart is empty</p>
+      </div>
+
+      <div class="cart-footer">
+        <p id="cart-total">Total: $0.00</p>
+        <button
+          id="checkout-button"
+          class="cta-button"
+          aria-label="Close cart panel"
+        >
+          Checkout
+        </button>
+      </div>
+    </div>
+    <div id="cart-overlay" class="cart-overlay" tabindex="-1"></div>
+
+    <!-- Do not edit below this line -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

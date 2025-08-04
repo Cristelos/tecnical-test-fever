@@ -1,0 +1,93 @@
+#location {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: $mh-section;
+  overflow: hidden;
+  background: image-set(
+    url("/src/assets/images/location/optimized/location-img.avif") type("image/avif"),
+    url("/src/assets/images/location/optimized/location-img.webp") type("image/webp")
+  );
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+
+  // Overlay
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+  }
+
+  .location-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $spacing-lg;
+    width: 100%;
+    max-width: $mw-content;
+    text-align: center;
+    margin-block: $spacing-xl;
+    background: $c-white;
+    border: $border-medium solid $c-primary;
+    border-radius: $radius-md;
+    box-shadow: $shadow-md;
+    overflow: hidden;
+
+    @media (max-width: $mw-tablet) {
+      grid-template-columns: 1fr;
+    }
+
+    #map {
+      border-right: $border-thin solid $c-primary;
+      overflow: hidden;
+      min-height: 400px; 
+    }
+
+    .location-info {
+      margin-block: 90px; 
+      text-wrap: pretty;
+      padding: $spacing-xl;
+
+      h2 {
+        line-height: 1;
+        margin-bottom: $spacing-md;
+      }
+
+      p {
+        line-height: 1.4;
+        margin-bottom: $spacing-lg;
+        color: $c-grey;
+        text-wrap: pretty;
+      }
+
+      .location-ctas {
+        margin-top: $spacing-xl;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: $spacing-lg + 2px; 
+      }
+    }
+  }
+
+  @media (max-width: $mw-tablet) {
+    min-height: $mh-section-mobile;
+    padding: $spacing-lg $spacing-md;
+
+    #map {
+      border-bottom: $border-thin solid $c-primary;
+      border-right: none;
+      overflow: hidden;
+      min-height: 400px;
+    }
+  }
+}

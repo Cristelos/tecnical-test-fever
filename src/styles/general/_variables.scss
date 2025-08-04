@@ -1,0 +1,107 @@
+// === Colors
+$c-fever-blue-primary: #1db1dd;
+$c-fever-blue-dark: #06232c;
+$c-fever-blue-light: #364550;
+$c-fever-blue-gradient: linear-gradient(
+  0deg,
+  rgba(83, 101, 113, 1) 0%,
+  rgba(54, 69, 80, 1) 100%
+);
+
+// Primary palette
+$c-primary: #225193;
+$c-primary-light: #479cd5;
+$c-accent: #ffdb00;
+$c-accent-alt: rgb(253, 156, 20);
+
+// Neutral palette
+$c-black: #252525;
+$c-grey: #8a8686;
+$c-white: #fff;
+$c-white-off: #efefef;
+
+// Typography
+$f-roboto: "Roboto", sans-serif;
+$f-montserrat: "Montserrat", sans-serif;
+
+// Font weights
+$fw-regular: 400;
+$fw-bold: 700;
+$fw-black: 900;
+
+// Sizes section content
+$mw-content: 1200px;
+$h-content: 100vh;
+$mh-section: 80vh;
+$mh-section-mobile: 60vh;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-xxl: 64px; 
+
+// Sizes
+$header-height: 100px;
+$logo-size-desktop: 180px;
+$logo-size-mobile: 140px;
+$logo-size-tablet: 120px;
+$menu-icon-size: 30px;
+$mobile-menu-width: 80%;
+$mobile-menu-max: 320px;
+$mw-desktop: 1200px;
+$mw-tablet: 768px;
+$mw-mobile: 480px;
+
+// Borders & radius
+$border-thin: 2px;
+$border-medium: 3px;
+$border-thick: 4px;
+$radius-md: 6px;
+$radius-lg: 12px;
+
+// Shadows
+$shadow-md: 5px 7px 0 $c-primary;
+$shadow-lg: 8px 10px 0 $c-primary;
+
+// Font sizes nav
+$fs-nav: 1.2rem;
+$fs-mobile-nav: 1.4rem;
+
+// Font sizes hero
+$fs-hero-title-desktop: 7.5rem;
+$fs-hero-title-mobile: 4.5rem;
+$fs-hero-subtitle-desktop: 2.4rem;
+$fs-hero-subtitle-mobile: 2.1rem;
+
+// Line heights hero
+$lh-hero-title-desktop: 8rem;
+$lh-hero-title-mobile: 5rem;
+$lh-hero-subtitle-mobile: 2.2rem;
+
+// Text shadows
+$shadow-text-hero: 8px 13px 0 $c-black, 1px -1px 0 $c-black, -1px 1px 0 $c-black,
+  1px 1px 0 $c-black;
+$shadow-text-subtitle: 3px 3px 0 $c-black, 1px -1px 0 $c-black,
+  -1px 1px 0 $c-black, 1px 1px 0 $c-black;
+
+// Font sizes menu
+$fs-menu-title: 1rem;
+$fs-menu-price: 1.3rem;
+$fs-menu-taxes: 0.8rem;
+$fs-menu-description: 1rem;
+
+// Font sizes buttons
+$fs-button: 1rem;
+
+// Cards & containers
+$padding-card: 32px;
+$padding-card-mobile: 16px;
+$card-min-height-desktop: 500px;
+$card-min-height-mobile: 400px;
+
+// Section margins
+$margin-section-desktop: 185px;
+$margin-section-mobile: 60px;

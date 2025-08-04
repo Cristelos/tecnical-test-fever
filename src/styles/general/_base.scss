@@ -1,0 +1,37 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 120px;
+}
+
+@media screen and (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: $f-roboto;
+  font-weight: $fw-regular;
+  color: $c-black;
+  background: $c-white;
+  line-height: 1.6;
+  padding-top: 100px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img,
+picture,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+h2 {
+  font-family: $f-montserrat;
+  font-size: 2rem;
+  line-height: 2;
+}

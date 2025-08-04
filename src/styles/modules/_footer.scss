@@ -1,0 +1,49 @@
+footer {
+  position: relative;
+  width: 100%;
+  padding: $spacing-lg $spacing-md;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: $c-primary;
+  color: $c-white;
+  text-align: center;
+  font-family: $f-roboto;
+  font-weight: $fw-bold;
+  font-size: 0.9rem; 
+  line-height: 1.6;
+  z-index: 1;
+
+  .footer-container {
+    min-height: 290px; 
+    width: 100%;
+    max-width: $mw-content; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-md;
+
+    p {
+      margin: 0;
+
+      a {
+        color: $c-accent-alt;
+        font-weight: $fw-bold;
+        text-decoration: underline;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: $c-accent;
+        }
+      }
+    }
+  }
+
+  @media (max-width: $mw-tablet) {
+    background-attachment: scroll;
+    font-size: 0.8rem; 
+    padding: $spacing-md $spacing-md;
+  }
+}
